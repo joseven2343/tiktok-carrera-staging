@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Perropolis</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="info-board"></div>
+
+    <div id="racetrack"></div>
+
+    <div id="winner-overlay" class="hidden">
+        <div class="winner-box">
+            <h1>¡GANADOR!</h1>
+            <p id="winner-info"></p>
+        </div>
+    </div>
+
+    <!-- El canvas para el confeti -->
+    <canvas id="confetti-canvas"></canvas>
+
+    <script src="./js/lib/gsap.min.js"></script>
+    <!-- ¡AQUÍ CARGAMOS LA NUEVA LIBRERÍA! -->
+    <script src="./js/lib/confetti.browser.js"></script>
+    <script src="./js/AudioManager.js"></script>
+    <script src="./renderer.js"></script>
+</body>
+</html>

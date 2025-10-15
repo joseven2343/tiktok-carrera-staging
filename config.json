@@ -1,0 +1,37 @@
+{
+  "tiktokUsername": "@nombredeusuario",
+  "raceSettings": {
+    "trackWidth": 1200,
+    "lapsToWin": 3
+  },
+  "participants": [
+    {
+      "id": "perros",
+      "name": "Si Te Gustan Los Perros",
+      "dogSprite": "assets/dogs/perro_golden_6frames.png",
+      "flagIcon": "assets/flags/ve.png"
+    },
+    {
+      "id": "gatos",
+      "name": "Si Te Gustan Los Gatos",
+      "dogSprite": "assets/dogs/perro_husky_6frames.png",
+      "flagIcon": "assets/flags/co.png"
+    }
+  ],
+  "giftMappings": [
+    {
+      "giftId": 5655,
+      "name": "Rose",
+      "pushes": "perros",
+      "power": 50,
+      "image": "assets/gifts/rose_3d.png"
+    },
+    {
+      "giftId": 9127,
+      "name": "tiktok",
+      "pushes": "gatos",
+      "power": 50,
+      "image": "assets/gifts/mishka_3d.png"
+    }
+  ]
+}
